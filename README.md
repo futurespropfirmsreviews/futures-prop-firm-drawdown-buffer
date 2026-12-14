@@ -4,6 +4,8 @@ Many futures prop firm traders know their account size but not the number that m
 
 Disclosure: This guide is for education only and is not financial advice. Rules, drawdown models, and thresholds can change, so always confirm the current terms in your firm's official documentation before trading.
 
+![Diagram comparing futures prop firm drawdown buffer under trailing, static, and end-of-day drawdown rules](futures-prop-firm-drawdown-buffer-calculator.png)
+
 ## What Is a Drawdown Buffer in Futures Prop Trading?
 Your drawdown buffer is the distance between your current account balance or equity and the level at which the account would breach its drawdown rule. If that floor is $48,000 and your balance is $50,500, your buffer is $2,500. That is the maximum loss you could absorb from that point before breaching, before considering fees, slippage, or any separate daily loss limit.
 The buffer is not your starting allowance. An account may begin with $2,000, yet after profits and a trailing floor, usable buffer could be smaller or larger. Knowing the live figure shows whether your normal risk per trade still fits.
@@ -55,3 +57,15 @@ No. The buffer measures distance to the overall drawdown floor. A daily loss lim
 Yes, under a static model, or after a trailing floor reaches its cap, profits above that point can increase the buffer beyond the original allowance. Confirm any cap in the official rules.
 ### What percentage of my buffer should I risk per trade?
 There is no universal figure, and no percentage removes risk. Many traders keep single-trade risk to a small fraction of the buffer so several losses do not end the account, and they reduce size as the buffer shrinks.
+### What is the drawdown floor?
+It is the balance/equity level you must stay above; falling to or below it can breach the account under the firm's rules.
+### Does open profit increase my buffer?
+Under static rules it may while open; under intraday trailing it can also raise the floor, so buffer may not grow as expected.
+### How do fees and slippage affect buffer?
+They reduce balance/equity, so include likely costs when sizing; a stop that exactly equals buffer leaves no room for slippage.
+### Can I recover buffer after a losing streak?
+Yes if you trade smaller and rebuild balance without breaching, but a trailing floor may stay high, so recovery can be slower.
+### Should buffer change my contract size?
+Yes. Size from remaining buffer and stop distance, not from headline account size.
+### Where do I find my current floor?
+In the firm's dashboard/platform or rulebook; confirm whether it is balance- or equity-based and when it updates.
